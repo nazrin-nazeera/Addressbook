@@ -1,0 +1,12 @@
+#11#
+Ram,1111111111,ram@example.com
+Sam,2222222222,sam@example.com
+NAZRin,1234567895,nazrinKn27@gmail.com
+nazrin,5689741236,hello23F@gmail.com
+lo,1237415263,lopa@g.c
+kochi,4532786514,hyder@123.c
+nazr,4174852563,hydera!23@k.c
+kevin,7854123695,kochi@123.c
+nazrinkl,8529637412,ammu@123.c
+Nazrin,1234568523,raju@123.c
+hhu,4565456545,kaka2123@14.c
